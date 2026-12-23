@@ -381,4 +381,4 @@ src/
 ## Contact
 
 Maintainer: Peter Yazdi
-Email: pyazdi@bccrc.ca
+Email: peteryazdi@gmail.com
